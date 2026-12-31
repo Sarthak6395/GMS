@@ -6,8 +6,6 @@ import Navbar from "@/components/Navbar";
 import { getTickets } from "@/lib/store";
 import { ArrowLeft, Printer } from "lucide-react";
 
-export const dynamic = "force-dynamic";
-
 function TicketDetailContent() {
   const params = useParams();
   const [tickets, setTickets] = useState([]);
