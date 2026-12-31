@@ -47,12 +47,7 @@ function NavbarInner({ roleLabel }) {
               Student Portal
             </Link>
           )}
-          <Link href="/track" className={linkClass("/track")}>
-            Track Ticket
-          </Link>
-          <Link href="/departments" className={linkClass("/departments")}>
-            Departments
-          </Link>
+          
           <Link href="/faq" className={linkClass("/faq")}>
             FAQ
           </Link>
